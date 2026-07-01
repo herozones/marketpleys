@@ -1,0 +1,11 @@
+node_modules/
+dist/
+.env
+oracle.pem
+oracle2.pem
+*.sqlite
+app.zip
+app.b64
+upload.bat
+chunker.py
+.DS_Store
