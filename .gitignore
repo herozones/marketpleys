@@ -1,5 +1,4 @@
 node_modules/
-dist/
 .env
 oracle.pem
 oracle2.pem
