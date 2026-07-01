@@ -1,0 +1,52 @@
+.app-header {
+  position: sticky;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 52px; /* Reduced from 60px */
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 16px;
+  z-index: 100;
+  border-bottom: 1px solid rgba(0,0,0,0.03);
+}
+
+.header-logo {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.logo-icon-bg {
+  background: var(--primary-teal);
+  width: 26px; /* Reduced from 32px */
+  height: 26px;
+  border-radius: 6px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 2px 4px rgba(0, 77, 64, 0.2);
+}
+
+.logo-text {
+  font-weight: 800;
+  font-size: 1rem; /* Reduced from 1.25rem */
+  letter-spacing: 0.5px;
+  color: var(--text-dark);
+}
+
+.notification-btn {
+  position: relative;
+}
+
+.notification-dot {
+  position: absolute;
+  top: 4px;
+  right: 6px;
+  width: 6px;
+  height: 6px;
+  background-color: #E74C3C;
+  border-radius: 50%;
+  border: 2px solid var(--glass-bg);
+}
